@@ -1,8 +1,8 @@
 cask "moss" do
-  version "0.15.27"
-  sha256 "e7a809a6bfeecde4dd41f83c1ceca86beadb17edb99c472cee14cc211d4e463f"
+  version "0.15.29"
+  sha256 "280ab04a1f801972e380cc4881ab8bda367590614a491327836b473b65dd941c"
 
-  url "https://github.com/Symbiosis-Lab/moss/releases/download/v#{version}/moss_#{version}_universal.dmg"
+  url "https://github.com/Symbiosis-Lab/moss/releases/download/v#{version}/moss.dmg"
   name "moss"
   desc "Turn a folder of markdown notes into a website"
   homepage "https://mosspub.com/"

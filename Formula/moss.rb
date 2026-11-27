@@ -10,20 +10,20 @@ class Moss < Formula
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.27/moss-darwin-universal"
-    sha256 "410e4c570e2b600c22e9c0f27d6112b08587ec42a89e9e8ea283d4e2760a87e9"
+    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.29/moss-cli-mac"
+    sha256 "832a7ec2da1d29433751397a9a24009c48fbbbf8486db6cdf106421ab639c888"
   else
-    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.27/moss-linux-x86_64"
-    sha256 "d444fd9fa115965c114a43495a9d661dfb16a49c1bd9a70acbe2e9e1e467c743"
+    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.29/moss-cli-linux-x86_64"
+    sha256 "99b57ae9a49c96b7e6195a1b7d3241015397eb487f6e755f50ba8cb2f674ea51"
 
     depends_on arch: :x86_64
   end
 
   def install
     if OS.mac?
-      bin.install "moss-darwin-universal" => "moss"
+      bin.install "moss-cli-mac" => "moss"
     else
-      bin.install "moss-linux-x86_64" => "moss"
+      bin.install "moss-cli-linux-x86_64" => "moss"
     end
   end
 
