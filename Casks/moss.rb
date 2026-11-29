@@ -1,6 +1,6 @@
 cask "moss" do
-  version "0.15.29"
-  sha256 "280ab04a1f801972e380cc4881ab8bda367590614a491327836b473b65dd941c"
+  version "0.15.30"
+  sha256 "d7f1cf3a0aa013e8c983550c1bc78444d36f59639f22cfb694c392373997927d"
 
   url "https://github.com/Symbiosis-Lab/moss/releases/download/v#{version}/moss.dmg"
   name "moss"
