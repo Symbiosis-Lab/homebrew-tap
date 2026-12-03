@@ -10,11 +10,11 @@ class Moss < Formula
   license "MIT"
 
   if OS.mac?
-    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.30/moss-cli-mac"
-    sha256 "35cc7784bc2a82fea4ef7c87a5fc60d2da9a60c479bcc7a9e5f86045e8e4ea8b"
+    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.32/moss-cli-mac"
+    sha256 "51ff48574695f2a266099fd29a594765118786e78f124fa4404bb522088af944"
   else
-    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.30/moss-cli-linux-x86_64"
-    sha256 "bd485290c42e7745177546ab44f4a67007682e98d6c311528598de1eed18d1c1"
+    url "https://github.com/Symbiosis-Lab/moss/releases/download/v0.15.32/moss-cli-linux-x86_64"
+    sha256 "38135aada409b9f0cd5c23186a47c1d0589d9948490f1533a851692a13162b5d"
 
     depends_on arch: :x86_64
   end
